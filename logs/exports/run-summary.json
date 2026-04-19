@@ -1,0 +1,142 @@
+[
+  {
+    "id": "dde0267a-ea71-4930-a69f-07e116b9ca1e",
+    "clientId": "true-rank-digital",
+    "workerKey": "site-entity-audit",
+    "status": "SUCCESS",
+    "itemCount": 4,
+    "positiveCount": 4,
+    "startedAt": "2026-04-19T08:09:46.219Z",
+    "completedAt": "2026-04-19T08:09:49.441Z"
+  },
+  {
+    "id": "b5acf032-9d5a-49cf-bdb9-15e38a8f711d",
+    "clientId": "true-rank-digital",
+    "workerKey": "review-signal-monitor",
+    "status": "SUCCESS",
+    "itemCount": 60,
+    "positiveCount": 0,
+    "startedAt": "2026-04-19T08:09:39.544Z",
+    "completedAt": "2026-04-19T08:09:46.219Z"
+  },
+  {
+    "id": "8ea7521e-0a51-4bb6-8da5-cc89765580a8",
+    "clientId": "true-rank-digital",
+    "workerKey": "brand-mention-discovery",
+    "status": "SUCCESS",
+    "itemCount": 128,
+    "positiveCount": 64,
+    "startedAt": "2026-04-19T08:09:32.971Z",
+    "completedAt": "2026-04-19T08:09:39.543Z"
+  },
+  {
+    "id": "2ae9351c-fa42-463e-91b5-c2e708be5716",
+    "clientId": "true-rank-digital",
+    "workerKey": "brand-serp-monitor",
+    "status": "SUCCESS",
+    "itemCount": 50,
+    "positiveCount": 14,
+    "startedAt": "2026-04-19T08:09:28.182Z",
+    "completedAt": "2026-04-19T08:09:32.971Z"
+  },
+  {
+    "id": "6f002c08-be4d-45d1-a3e2-0c82019965e0",
+    "clientId": "true-rank-digital",
+    "workerKey": "site-entity-audit",
+    "status": "SUCCESS",
+    "itemCount": 4,
+    "positiveCount": 0,
+    "startedAt": "2026-04-19T08:08:49.409Z",
+    "completedAt": "2026-04-19T08:08:52.168Z"
+  },
+  {
+    "id": "7f14fcf2-efbb-44fb-8653-192e065de18b",
+    "clientId": "true-rank-digital",
+    "workerKey": "review-signal-monitor",
+    "status": "FAILED",
+    "itemCount": 0,
+    "positiveCount": 0,
+    "startedAt": "2026-04-19T08:08:49.248Z",
+    "completedAt": "2026-04-19T08:08:49.408Z"
+  },
+  {
+    "id": "7fb5556f-c2cf-4398-8a2d-7ed0ce8154f1",
+    "clientId": "true-rank-digital",
+    "workerKey": "brand-mention-discovery",
+    "status": "SUCCESS",
+    "itemCount": 128,
+    "positiveCount": 0,
+    "startedAt": "2026-04-19T08:08:38.952Z",
+    "completedAt": "2026-04-19T08:08:49.247Z"
+  },
+  {
+    "id": "ee7b67ff-97c8-4379-a431-d4d2498eba30",
+    "clientId": "true-rank-digital",
+    "workerKey": "brand-serp-monitor",
+    "status": "SUCCESS",
+    "itemCount": 50,
+    "positiveCount": 0,
+    "startedAt": "2026-04-19T08:08:32.621Z",
+    "completedAt": "2026-04-19T08:08:38.952Z"
+  },
+  {
+    "id": "9b7c81bd-caa1-47f0-ac87-e5c0d9441983",
+    "clientId": "sample-client",
+    "workerKey": "review-wins",
+    "status": "FAILED",
+    "itemCount": 0,
+    "positiveCount": 0,
+    "startedAt": "2026-04-19T07:48:46.591Z",
+    "completedAt": "2026-04-19T07:48:46.720Z"
+  },
+  {
+    "id": "ffeb7e4f-ef31-4bc8-afb4-79a6872e2360",
+    "clientId": "sample-client",
+    "workerKey": "search-visibility",
+    "status": "FAILED",
+    "itemCount": 0,
+    "positiveCount": 0,
+    "startedAt": "2026-04-19T07:48:46.452Z",
+    "completedAt": "2026-04-19T07:48:46.590Z"
+  },
+  {
+    "id": "e243eaf5-54fa-4441-baac-5dd17d3b0821",
+    "clientId": "sample-client",
+    "workerKey": "brand-mentions",
+    "status": "FAILED",
+    "itemCount": 0,
+    "positiveCount": 0,
+    "startedAt": "2026-04-19T07:48:46.246Z",
+    "completedAt": "2026-04-19T07:48:46.446Z"
+  },
+  {
+    "id": "cbb9cb04-daf8-4c84-85c4-a192d94863f8",
+    "clientId": "sample-client",
+    "workerKey": "search-visibility",
+    "status": "FAILED",
+    "itemCount": 0,
+    "positiveCount": 0,
+    "startedAt": "2026-04-19T07:47:29.186Z",
+    "completedAt": "2026-04-19T07:47:29.186Z"
+  },
+  {
+    "id": "33a323aa-c2fb-4c85-a2fa-b6495041fde7",
+    "clientId": "sample-client",
+    "workerKey": "review-wins",
+    "status": "FAILED",
+    "itemCount": 0,
+    "positiveCount": 0,
+    "startedAt": "2026-04-19T07:47:29.186Z",
+    "completedAt": "2026-04-19T07:47:29.186Z"
+  },
+  {
+    "id": "dd1aa157-2f15-4db0-a563-541f9f5fca50",
+    "clientId": "sample-client",
+    "workerKey": "brand-mentions",
+    "status": "FAILED",
+    "itemCount": 0,
+    "positiveCount": 0,
+    "startedAt": "2026-04-19T07:47:29.184Z",
+    "completedAt": "2026-04-19T07:47:29.185Z"
+  }
+]
