@@ -1,0 +1,182 @@
+[
+  {
+    "id": "aask-east-brunswick",
+    "name": "Aask East Brunswick",
+    "brandTerms": ["Aask East Brunswick", "Aask PT Rehab East Brunswick"],
+    "domains": ["aaskptrehab.com"],
+    "startUrls": ["https://www.aaskptrehab.com/east-brunswick"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["Aask East Brunswick", "Aask East Brunswick reviews", "Aask East Brunswick testimonials", "best Aask East Brunswick", "Aask East Brunswick physical therapy"]
+  },
+  {
+    "id": "aask-plainfield",
+    "name": "Aask Plainfield",
+    "brandTerms": ["Aask Plainfield", "Aask PT Rehab Plainfield", "Aask South Plainfield"],
+    "domains": ["aaskptrehab.com"],
+    "startUrls": ["https://www.aaskptrehab.com/south-plainfield?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=2651167743728640983"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["Aask Plainfield", "Aask Plainfield reviews", "Aask South Plainfield testimonials", "best Aask Plainfield", "Aask Plainfield physical therapy"]
+  },
+  {
+    "id": "jersey-tech-pros",
+    "name": "Jersey Tech Pros",
+    "brandTerms": ["Jersey Tech Pros"],
+    "domains": ["jerseytechpros.com"],
+    "startUrls": ["https://jerseytechpros.com/?utm_source=google_business_profile&utm_medium=organic_local&utm_campaign=trd_gbp"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["Jersey Tech Pros", "Jersey Tech Pros reviews", "Jersey Tech Pros testimonials", "best IT support Jersey Tech Pros", "Jersey Tech Pros near me"]
+  },
+  {
+    "id": "mid-towing",
+    "name": "Mid Towing",
+    "brandTerms": ["Mid Towing"],
+    "domains": ["midtowing.com"],
+    "startUrls": ["https://midtowing.com/"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["Mid Towing", "Mid Towing reviews", "Mid Towing testimonials", "best Mid Towing", "Mid Towing near me"]
+  },
+  {
+    "id": "true-rank-digital",
+    "name": "True Rank Digital",
+    "brandTerms": ["True Rank Digital", "TRD"],
+    "domains": ["truerankdigital.com"],
+    "startUrls": ["https://truerankdigital.com/"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["True Rank Digital", "True Rank Digital reviews", "True Rank Digital testimonials", "best SEO agency True Rank Digital", "True Rank Digital near me"]
+  },
+  {
+    "id": "restivo-laser",
+    "name": "Restivo Laser",
+    "brandTerms": ["Restivo Laser", "Restivo Eye"],
+    "domains": ["restivoeye.com"],
+    "startUrls": ["https://www.restivoeye.com/?utm_source=google&utm_medium=organic&utm_campaign=trd&utm_content=website-button"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["Restivo Laser", "Restivo Laser reviews", "Restivo Eye testimonials", "best Restivo Laser", "Restivo Eye near me"]
+  },
+  {
+    "id": "all-play",
+    "name": "All Play",
+    "brandTerms": ["All Play", "All Play Does It All"],
+    "domains": ["allplaydoesitall.com"],
+    "startUrls": ["https://www.allplaydoesitall.com/"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["All Play", "All Play reviews", "All Play testimonials", "best All Play", "All Play near me"]
+  },
+  {
+    "id": "jr-auto",
+    "name": "JR Auto",
+    "brandTerms": ["JR Auto"],
+    "domains": ["jrsautospanb.com"],
+    "startUrls": ["https://jrsautospanb.com/"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["JR Auto", "JR Auto reviews", "JR Auto testimonials", "best JR Auto", "JR Auto near me"]
+  },
+  {
+    "id": "peter-pool",
+    "name": "Peter Pool",
+    "brandTerms": ["Peter Pool", "Peter Pool Service"],
+    "domains": ["peterspoolservice.com"],
+    "startUrls": ["https://www.peterspoolservice.com/"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["Peter Pool", "Peter Pool reviews", "Peter Pool testimonials", "best Peter Pool", "Peter Pool near me"]
+  },
+  {
+    "id": "road-warrior",
+    "name": "Road Warrior",
+    "brandTerms": ["Road Warrior", "Road Warrior Tow"],
+    "domains": ["roadwarriortow.com"],
+    "startUrls": ["https://roadwarriortow.com"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["Road Warrior", "Road Warrior reviews", "Road Warrior testimonials", "best Road Warrior towing", "Road Warrior near me"]
+  },
+  {
+    "id": "east-coast-pro-painting",
+    "name": "East Coast Pro Painting",
+    "brandTerms": ["East Coast Pro Painting"],
+    "domains": ["eastcoastpropainting.com"],
+    "startUrls": ["https://eastcoastpropainting.com/?utm_source=google&utm_medium=organic&utm_campaign=trd&utm_content=website-button"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["East Coast Pro Painting", "East Coast Pro Painting reviews", "East Coast Pro Painting testimonials", "best East Coast Pro Painting", "East Coast Pro Painting near me"]
+  },
+  {
+    "id": "lincoln-roofing",
+    "name": "Lincoln Roofing",
+    "brandTerms": ["Lincoln Roofing", "Lincoln General Construction"],
+    "domains": ["lincolngeneralconstruction.com"],
+    "startUrls": ["https://lincolngeneralconstruction.com/"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["Lincoln Roofing", "Lincoln Roofing reviews", "Lincoln General Construction testimonials", "best Lincoln Roofing", "Lincoln Roofing near me"]
+  },
+  {
+    "id": "queen-of-the-paws",
+    "name": "Queen of the Paws",
+    "brandTerms": ["Queen of the Paws"],
+    "domains": ["queenofthepaws.com"],
+    "startUrls": ["https://www.queenofthepaws.com/"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["Queen of the Paws", "Queen of the Paws reviews", "Queen of the Paws testimonials", "best Queen of the Paws", "Queen of the Paws near me"]
+  },
+  {
+    "id": "salvy-hardwood",
+    "name": "Salvy Hardwood",
+    "brandTerms": ["Salvy Hardwood", "Salvy Hardwood Floors"],
+    "domains": ["salvyhardwoodfloors.com"],
+    "startUrls": ["https://www.salvyhardwoodfloors.com/"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["Salvy Hardwood", "Salvy Hardwood reviews", "Salvy Hardwood testimonials", "best Salvy Hardwood", "Salvy Hardwood near me"]
+  },
+  {
+    "id": "jacy-jones-sales",
+    "name": "Jacy Jones Sales",
+    "brandTerms": ["Jacy Jones Sales", "Jacky Jones Sales"],
+    "domains": ["jackyjonessales.com"],
+    "startUrls": ["https://www.jackyjonessales.com/"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["Jacy Jones Sales", "Jacky Jones Sales reviews", "Jacky Jones Sales testimonials", "best Jacy Jones Sales", "Jacy Jones Sales near me"]
+  },
+  {
+    "id": "manhattan-top-catering",
+    "name": "Manhattan Top Catering",
+    "brandTerms": ["Manhattan Top Catering"],
+    "domains": ["manhattantopcatering.com"],
+    "startUrls": ["https://www.manhattantopcatering.com/"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["Manhattan Top Catering", "Manhattan Top Catering reviews", "Manhattan Top Catering testimonials", "best Manhattan Top Catering", "Manhattan Top Catering near me"]
+  },
+  {
+    "id": "ny-catering-service",
+    "name": "NY Catering Service",
+    "brandTerms": ["NY Catering Service", "NYC Catering Service"],
+    "domains": ["nycateringservice.com"],
+    "startUrls": ["https://www.nycateringservice.com/?utm_source=google&utm_medium=organic&utm_campaign=trd&utm_content=website-button"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["NY Catering Service", "NY Catering Service reviews", "NY Catering Service testimonials", "best NY Catering Service", "NY Catering Service near me"]
+  },
+  {
+    "id": "shoreline-pools",
+    "name": "Shoreline Pools",
+    "brandTerms": ["Shoreline Pools", "Shoreline Pools of NJ"],
+    "domains": ["shorelinepoolsofnj.com"],
+    "startUrls": ["https://shorelinepoolsofnj.com/"],
+    "reportRecipients": ["jarvis@truerankdigital.com"],
+    "workers": ["brand-serp-monitor", "brand-mention-discovery", "review-signal-monitor", "site-entity-audit"],
+    "seedQueries": ["Shoreline Pools", "Shoreline Pools reviews", "Shoreline Pools testimonials", "best Shoreline Pools", "Shoreline Pools near me"]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+  "actorSpecification": 1,
+  "name": "trd-review-signal-monitor",
+  "title": "TRD Review Signal Monitor",
+  "description": "Discovers positive review-oriented search results and estimates ratings from snippets or fetched pages.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile"
+}

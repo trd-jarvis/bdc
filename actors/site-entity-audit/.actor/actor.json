@@ -1,0 +1,10 @@
+{
+  "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+  "actorSpecification": 1,
+  "name": "trd-site-entity-audit",
+  "title": "TRD Site Entity Audit",
+  "description": "Extracts positive on-site entity, schema, contact, and trust signals from client websites.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "TRD Brand Mention Discovery Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "clientName": {
+      "title": "Client name",
+      "description": "Primary client or brand name.",
+      "editor": "textfield",
+      "type": "string"
+    },
+    "brandTerms": {
+      "title": "Brand terms",
+      "description": "Brand variations that should count as a mention match.",
+      "type": "array",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      }
+    },
+    "domains": {
+      "title": "Owned domains",
+      "description": "Owned domains to exclude from external mention results.",
+      "type": "array",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      }
+    },
+    "modifiers": {
+      "title": "Mention modifiers",
+      "description": "Positive modifiers to pair with the brand search.",
+      "type": "array",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      }
+    },
+    "maxResultsPerQuery": {
+      "title": "Max results per query",
+      "description": "How many results to keep from each query.",
+      "editor": "number",
+      "type": "integer",
+      "default": 10
+    }
+  },
+  "required": [
+    "clientName"
+  ]
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "key": "brand-mentions",
+    "label": "Brand Mentions",
+    "actorId": "your-user/brand-mentions-actor",
+    "datasetFields": {
+      "title": "title",
+      "url": "url",
+      "snippet": "snippet",
+      "publishedAt": "publishedAt"
+    },
+    "inputTemplate": {
+      "queries": "{{seedQueries}}"
+    },
+    "positiveSignals": {
+      "requiredKeywords": [
+        "award",
+        "featured",
+        "top",
+        "best",
+        "recommend"
+      ],
+      "blockedKeywords": [
+        "lawsuit",
+        "complaint",
+        "scam",
+        "refund"
+      ],
+      "minimumScore": 60
+    }
+  },
+  {
+    "key": "search-visibility",
+    "label": "Search Visibility",
+    "actorId": "your-user/search-visibility-actor",
+    "datasetFields": {
+      "title": "title",
+      "url": "url",
+      "snippet": "description",
+      "rank": "rank"
+    },
+    "inputTemplate": {
+      "queries": "{{seedQueries}}"
+    },
+    "positiveSignals": {
+      "requiredKeywords": [
+        "top",
+        "best",
+        "guide",
+        "recommended"
+      ],
+      "blockedKeywords": [
+        "complaint",
+        "penalty",
+        "drop"
+      ],
+      "minimumScore": 55
+    }
+  },
+  {
+    "key": "review-wins",
+    "label": "Review Wins",
+    "actorId": "your-user/review-monitor-actor",
+    "datasetFields": {
+      "title": "title",
+      "url": "url",
+      "snippet": "text",
+      "rating": "rating"
+    },
+    "inputTemplate": {
+      "queries": "{{brandTerms}}"
+    },
+    "positiveSignals": {
+      "requiredKeywords": [
+        "5 star",
+        "excellent",
+        "amazing",
+        "highly recommend"
+      ],
+      "blockedKeywords": [
+        "1 star",
+        "terrible",
+        "refund",
+        "worst"
+      ],
+      "minimumScore": 65
+    }
+  }
+]

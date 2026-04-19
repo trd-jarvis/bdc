@@ -1,0 +1,10 @@
+{
+  "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+  "actorSpecification": 1,
+  "name": "trd-brand-mention-discovery",
+  "title": "TRD Brand Mention Discovery",
+  "description": "Finds external positive brand mentions and citations for TRD clients.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sample-client",
+    "name": "Sample Client",
+    "brandTerms": [
+      "Sample Client",
+      "SampleClient"
+    ],
+    "domains": [
+      "sampleclient.com"
+    ],
+    "competitors": [
+      "Competitor One"
+    ],
+    "reportRecipients": [
+      "owner@sampleclient.com"
+    ],
+    "workers": [
+      "brand-mentions",
+      "search-visibility",
+      "review-wins"
+    ],
+    "seedQueries": [
+      "Sample Client",
+      "Sample Client reviews",
+      "best alternative to Competitor One"
+    ]
+  }
+]

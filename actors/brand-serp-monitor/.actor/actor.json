@@ -1,0 +1,10 @@
+{
+  "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+  "actorSpecification": 1,
+  "name": "trd-brand-serp-monitor",
+  "title": "TRD Brand SERP Monitor",
+  "description": "Collects brand and SEO-positive search results from Bing for TRD client monitoring.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile"
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "key": "brand-serp-monitor",
+    "label": "Brand SERP Monitor",
+    "actorId": "riMZe5SflDLyAibIc",
+    "datasetFields": {
+      "title": "title",
+      "url": "url",
+      "snippet": "snippet",
+      "rank": "rank"
+    },
+    "inputTemplate": {
+      "clientName": "{{clientName}}",
+      "brandTerms": "{{brandTerms}}",
+      "domains": "{{domains}}",
+      "queries": "{{seedQueries}}",
+      "maxResultsPerQuery": 10
+    },
+    "positiveSignals": {
+      "requiredKeywords": [
+        "best",
+        "top",
+        "featured",
+        "trusted",
+        "recommended"
+      ],
+      "blockedKeywords": [
+        "complaint",
+        "lawsuit",
+        "refund",
+        "scam"
+      ],
+      "minimumScore": 48
+    }
+  },
+  {
+    "key": "brand-mention-discovery",
+    "label": "Brand Mention Discovery",
+    "actorId": "PCfmnXxdIG8KgsFzp",
+    "datasetFields": {
+      "title": "title",
+      "url": "url",
+      "snippet": "snippet",
+      "rank": "rank"
+    },
+    "inputTemplate": {
+      "clientName": "{{clientName}}",
+      "brandTerms": "{{brandTerms}}",
+      "domains": "{{domains}}",
+      "maxResultsPerQuery": 8
+    },
+    "positiveSignals": {
+      "requiredKeywords": [
+        "featured",
+        "best",
+        "award",
+        "interview",
+        "podcast",
+        "recommended"
+      ],
+      "blockedKeywords": [
+        "complaint",
+        "scam",
+        "lawsuit"
+      ],
+      "minimumScore": 54
+    }
+  },
+  {
+    "key": "review-signal-monitor",
+    "label": "Review Signal Monitor",
+    "actorId": "R5r8Rc2hBy0NCWlqS",
+    "datasetFields": {
+      "title": "title",
+      "url": "url",
+      "snippet": "snippet",
+      "rank": "rank",
+      "rating": "rating"
+    },
+    "inputTemplate": {
+      "clientName": "{{clientName}}",
+      "brandTerms": "{{brandTerms}}",
+      "maxResultsPerQuery": 6
+    },
+    "positiveSignals": {
+      "requiredKeywords": [
+        "review",
+        "testimonial",
+        "recommend",
+        "excellent",
+        "amazing"
+      ],
+      "blockedKeywords": [
+        "1 star",
+        "terrible",
+        "worst",
+        "complaint"
+      ],
+      "minimumScore": 52
+    }
+  },
+  {
+    "key": "site-entity-audit",
+    "label": "Site Entity Audit",
+    "actorId": "CTmlNfen2cMQy6z3h",
+    "datasetFields": {
+      "title": "title",
+      "url": "url",
+      "snippet": "snippet"
+    },
+    "inputTemplate": {
+      "clientName": "{{clientName}}",
+      "startUrls": "{{startUrls}}",
+      "domains": "{{domains}}"
+    },
+    "positiveSignals": {
+      "requiredKeywords": [
+        "schema",
+        "review",
+        "trust",
+        "social",
+        "phone",
+        "location"
+      ],
+      "blockedKeywords": [
+        "error",
+        "missing"
+      ],
+      "minimumScore": 42
+    }
+  }
+]

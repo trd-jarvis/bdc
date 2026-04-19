@@ -1,0 +1,60 @@
+{
+  "title": "TRD Brand SERP Monitor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "clientName": {
+      "title": "Client name",
+      "description": "Primary client or brand name.",
+      "editor": "textfield",
+      "type": "string"
+    },
+    "brandTerms": {
+      "title": "Brand terms",
+      "description": "Brand variations that should count as a match.",
+      "type": "array",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      }
+    },
+    "domains": {
+      "title": "Client domains",
+      "description": "Owned domains that should count as positive matches.",
+      "type": "array",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      }
+    },
+    "queries": {
+      "title": "Queries",
+      "description": "Search phrases to run against Bing.",
+      "type": "array",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      }
+    },
+    "maxResultsPerQuery": {
+      "title": "Max results per query",
+      "description": "How many results to keep from each query.",
+      "editor": "number",
+      "type": "integer",
+      "default": 10
+    },
+    "positiveKeywords": {
+      "title": "Positive keywords",
+      "description": "Positive modifiers used to enrich the result metadata.",
+      "type": "array",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "clientName",
+    "domains"
+  ]
+}

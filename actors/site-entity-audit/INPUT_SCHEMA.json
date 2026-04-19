@@ -1,0 +1,35 @@
+{
+  "title": "TRD Site Entity Audit Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "clientName": {
+      "title": "Client name",
+      "description": "Primary client or brand name.",
+      "editor": "textfield",
+      "type": "string"
+    },
+    "startUrls": {
+      "title": "Site URLs",
+      "description": "One or more starting URLs to inspect on the client site.",
+      "type": "array",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      }
+    },
+    "domains": {
+      "title": "Domains",
+      "description": "Domains that should count as internal links.",
+      "type": "array",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "clientName",
+    "startUrls"
+  ]
+}
