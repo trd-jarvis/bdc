@@ -9,8 +9,9 @@ This project is a positive-signal monitoring pipeline for AI visibility, GEO/AIO
 3. Raw results are stored in SQLite and written to timestamped JSON snapshots.
 4. The scorer filters to GOOD or POSITIVE findings only.
 5. `npm run queue-report -- --client <client-id>` compiles unsent positive findings into a True Rank Digital themed HTML email.
-6. `npm run send-report -- --client <client-id>` sends the email with SMTP credentials and marks included findings as sent.
-7. `npm run publish-logs` exports Git-friendly summaries and pushes log artifacts to the configured Git remote.
+6. `npm run report-payload -- --client <client-id>` emits the queued Gmail-ready payload for the Codex Gmail connector.
+7. After Gmail delivery, `npm run mark-report-sent -- --client <client-id> --report-id <report-id> [--message-id <gmail-message-id>]` marks included findings as sent.
+8. `npm run publish-logs` exports Git-friendly summaries and pushes log artifacts to the configured Git remote.
 
 ## Current project boundaries
 
@@ -21,7 +22,7 @@ This project is a positive-signal monitoring pipeline for AI visibility, GEO/AIO
 ## Recommended automation split
 
 - `Morning Monitor`: run the monitor for all active clients.
-- `Positive Report Dispatch`: queue and send reports only when new positive findings exist.
+- `Positive Report Dispatch`: queue reports, send them with the Gmail connector, and then mark them sent.
 - `Log Publisher`: export and push JSON summaries to GitHub.
 - `Seed Maintenance`: refresh client seed queries and competitor lists when strategy changes.
 

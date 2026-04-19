@@ -1,10 +1,9 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import nodemailer from "nodemailer";
 import { env } from "../config.js";
 import type { ClientConfig } from "../types.js";
 import { REPORT_DIR, ensureRuntimeDirs } from "./fs.js";
-import { getPendingSignals, queueReport } from "./db.js";
+import { getLatestQueuedReport, getPendingSignals, queueReport } from "./db.js";
 
 ensureRuntimeDirs();
 
@@ -18,6 +17,7 @@ export function buildTrueRankHtml(
 
   const subject = `Positive visibility wins for ${client.name}`;
   const cards = findings
+    .slice(0, 12)
     .map(
       (finding) => `
         <tr>
@@ -124,27 +124,29 @@ export function writeQueuedReport(client: ClientConfig): { reportId: string; htm
   };
 }
 
-export async function sendHtmlReport(recipient: string, subject: string, htmlPath: string): Promise<string | undefined> {
-  const transporter = nodemailer.createTransport({
-    host: env.SMTP_HOST,
-    port: env.SMTP_PORT,
-    secure: env.SMTP_SECURE,
-    auth:
-      env.SMTP_USER && env.SMTP_PASS
-        ? {
-            user: env.SMTP_USER,
-            pass: env.SMTP_PASS,
-          }
-        : undefined,
-  });
+export interface QueuedReportPayload {
+  reportId: string;
+  clientId: string;
+  recipient: string;
+  subject: string;
+  htmlPath: string;
+  body: string;
+  signalIds: string[];
+}
 
-  const html = readFileSync(htmlPath, "utf8");
-  const info = await transporter.sendMail({
-    from: env.SMTP_FROM,
-    to: recipient,
-    subject,
-    html,
-  });
+export function getQueuedReportPayload(clientId: string): QueuedReportPayload | null {
+  const report = getLatestQueuedReport(clientId);
+  if (!report) {
+    return null;
+  }
 
-  return info.messageId;
+  return {
+    reportId: report.id,
+    clientId: report.clientId,
+    recipient: report.recipient,
+    subject: report.subject,
+    htmlPath: report.htmlPath,
+    body: readFileSync(report.htmlPath, "utf8"),
+    signalIds: report.signalIds,
+  };
 }

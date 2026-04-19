@@ -3,7 +3,6 @@ import { getClientById, getWorkerMap } from "./config.js";
 import { runWorker } from "./lib/apify.js";
 import {
   completeRun,
-  getLatestQueuedReport,
   initDb,
   insertPositiveSignals,
   insertRawFindings,
@@ -11,7 +10,7 @@ import {
   markSignalsSent,
   startRun,
 } from "./lib/db.js";
-import { writeQueuedReport, sendHtmlReport } from "./lib/email.js";
+import { getQueuedReportPayload, writeQueuedReport } from "./lib/email.js";
 import { ensureRuntimeDirs } from "./lib/fs.js";
 import { exportAndPublishLogs } from "./lib/git.js";
 import { logger } from "./lib/logger.js";
@@ -98,21 +97,43 @@ program
   });
 
 program
-  .command("send-report")
+  .command("report-payload")
   .requiredOption("--client <clientId>", "Client identifier from config/clients.json")
-  .description("Send the latest queued HTML report for a client.")
-  .action(async (options: { client: string }) => {
+  .description("Print the latest queued report payload for Gmail connector delivery.")
+  .action((options: { client: string }) => {
     initDb();
-    const report = getLatestQueuedReport(options.client);
-    if (!report) {
+    const payload = getQueuedReportPayload(options.client);
+    if (!payload) {
       console.log(`No queued report found for ${options.client}.`);
       return;
     }
 
-    const messageId = await sendHtmlReport(report.recipient, report.subject, report.htmlPath);
-    markReportSent(report.id, messageId);
-    markSignalsSent(report.signalIds);
-    console.log(`Report sent to ${report.recipient}.`);
+    console.log(JSON.stringify(payload, null, 2));
+  });
+
+program
+  .command("mark-report-sent")
+  .requiredOption("--client <clientId>", "Client identifier from config/clients.json")
+  .requiredOption("--report-id <reportId>", "Queued report identifier")
+  .option("--message-id <messageId>", "Connector message identifier")
+  .description("Mark a queued report as sent after Gmail connector delivery.")
+  .action((options: { client: string; reportId: string; messageId?: string }) => {
+    initDb();
+    const payload = getQueuedReportPayload(options.client);
+    if (!payload) {
+      console.log(`No queued report found for ${options.client}.`);
+      return;
+    }
+
+    if (payload.reportId !== options.reportId) {
+      throw new Error(
+        `Queued report mismatch for ${options.client}. Expected ${payload.reportId} but received ${options.reportId}.`,
+      );
+    }
+
+    markReportSent(payload.reportId, options.messageId ?? null);
+    markSignalsSent(payload.signalIds);
+    console.log(`Marked report ${payload.reportId} as sent.`);
   });
 
 program

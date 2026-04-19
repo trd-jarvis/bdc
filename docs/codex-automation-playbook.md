@@ -20,19 +20,20 @@ npm run run-monitor -- --client <client-id>
 
 ## 2. Report Builder + Sender
 
-Goal: package unsent positive signals into a humanized True Rank Digital HTML email and send it.
+Goal: package unsent positive signals into a humanized True Rank Digital HTML email and send it through the Gmail connector.
 
 Suggested prompt:
 
 ```text
-Use the local skill true-rank-email-reporter. Queue the report for client <client-id>, inspect the generated HTML preview, and send it only if there are pending positive signals. Do not send an email when there are no pending wins.
+Use the local skill true-rank-email-reporter. Queue the report for client <client-id>, load the queued payload, send it with the integrated Gmail connector, and mark it sent only after Gmail succeeds. Do not send an email when there are no pending wins.
 ```
 
 Suggested command path:
 
 ```bash
 npm run queue-report -- --client <client-id>
-npm run send-report -- --client <client-id>
+npm run report-payload -- --client <client-id>
+npm run mark-report-sent -- --client <client-id> --report-id <report-id> [--message-id <gmail-message-id>]
 ```
 
 ## 3. Log Publisher

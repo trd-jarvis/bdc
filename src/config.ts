@@ -9,15 +9,6 @@ loadDotEnv();
 const envSchema = z.object({
   APIFY_TOKENS: z.string().optional(),
   APIFY_PRIMARY_TOKEN: z.string().optional(),
-  SMTP_HOST: z.string().optional(),
-  SMTP_PORT: z.coerce.number().default(587),
-  SMTP_SECURE: z
-    .string()
-    .optional()
-    .transform((value) => value === "true"),
-  SMTP_USER: z.string().optional(),
-  SMTP_PASS: z.string().optional(),
-  SMTP_FROM: z.string().optional(),
   SLACK_CHANNEL_ID: z.string().optional(),
   LOG_GIT_REMOTE: z.string().optional(),
   LOG_GIT_BRANCH: z.string().default("main"),

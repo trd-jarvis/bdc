@@ -1,6 +1,6 @@
 ---
 name: true-rank-email-reporter
-description: Use this skill when the automation should turn newly discovered GOOD or POSITIVE signals into a True Rank Digital themed HTML email, send it over SMTP, and mark the findings as reported.
+description: Use this skill when the automation should turn newly discovered GOOD or POSITIVE signals into a True Rank Digital themed HTML email, send it with the integrated Gmail connector, and mark the findings as reported.
 ---
 
 # True Rank Email Reporter
@@ -10,9 +10,10 @@ Use this skill for positive-only alert delivery.
 ## Workflow
 
 1. Queue the report with `npm run queue-report -- --client <client-id>`.
-2. Inspect the generated preview in `data/reports/`.
-3. Send the report with `npm run send-report -- --client <client-id>`.
-4. If there are no queued findings, do not send an email.
+2. Load the payload with `npm run report-payload -- --client <client-id>`.
+3. Use the Gmail connector to send the HTML body to the queued recipient with the queued subject.
+4. Mark it sent with `npm run mark-report-sent -- --client <client-id> --report-id <report-id> [--message-id <gmail-message-id>]`.
+5. If there are no queued findings, do not send an email.
 
 ## Expected behavior
 
@@ -22,5 +23,5 @@ Use this skill for positive-only alert delivery.
 
 ## Notes
 
-- SMTP credentials come from `.env`.
 - The default recipient falls back to the client config, then `DEFAULT_REPORT_RECIPIENT`.
+- Delivery should use the integrated Gmail plugin, not SMTP credentials.

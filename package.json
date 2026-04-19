@@ -9,7 +9,8 @@
     "bootstrap": "tsx src/cli.ts bootstrap",
     "run-monitor": "tsx src/cli.ts run-monitor",
     "queue-report": "tsx src/cli.ts queue-report",
-    "send-report": "tsx src/cli.ts send-report",
+    "report-payload": "tsx src/cli.ts report-payload",
+    "mark-report-sent": "tsx src/cli.ts mark-report-sent",
     "publish-logs": "tsx src/cli.ts publish-logs",
     "apify": "apify"
   },
@@ -17,13 +18,11 @@
     "apify-client": "^2.12.6",
     "commander": "^14.0.1",
     "dotenv": "^17.2.3",
-    "nodemailer": "^7.0.5",
     "pino": "^10.1.0",
     "zod": "^4.1.12"
   },
   "devDependencies": {
     "@types/node": "^24.8.1",
-    "@types/nodemailer": "^7.0.2",
     "apify-cli": "^1.4.0",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3"
